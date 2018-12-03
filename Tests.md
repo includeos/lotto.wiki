@@ -31,3 +31,19 @@ There are two options for running a script:
 | `OriginalAlias` | The original alias that the starbase should have |
 | `ImageID` | ID of image built from a custom service in the same test |
 | `BuilderID` | ID of the builder that was supplied as a parameter to lotto |
+
+# Example testspec.json
+The following is an example configuration: 
+```
+{
+  "clientcommandscript": "hey-http-test.sh",
+  "naclfile": "dnat-snat.nacl",
+  "setup": {
+      "client1": "install_hey.sh",
+      "client3": "apache_server_setup.sh"
+    },
+  "cleanup": {
+    "client3": "apache_server_cleanup.sh"
+  }
+}
+```
