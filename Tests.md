@@ -16,7 +16,7 @@ Contains the specifications for a specific test. Can have the following fields:
 | `cleanup` | NO | Cleanup script to run when test is finished |  
 | `customservicepath` | NO | Path to a custom service that should be built, pushed and deployed |
 | `shouldfail` | NO | Flag indicating if the test is expected to fail or not (default: false) |
-| `deploy` | NO | Flag indicating if test should deploy or not (default: true) |
+| `nodeploy` | NO | Do not perform a deployment (default: false) |
 
 ## ClientCommandScript vs. HostCommandScript
 There are two options for running a script:
