@@ -22,6 +22,7 @@ Contains the specifications for a specific test. Can have the following fields:
 There are two options for running a script:
 
 **ClientCommandScript:** is run on client1.
+
 **HostCommandScript:** is run on the host that initiates the lotto test. This type of script has the option to issue Mothership commands. The script can contain templates for useful information. Supported template options are:
 
 | Template name | Description |
